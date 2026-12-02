@@ -1,0 +1,227 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --rose: #d85d78;
+  --rose-dark: #b94361;
+  --ink: #563b46;
+  --muted: #987d86;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 28px 18px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  position: relative;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 15% 15%, #ffe1e8 0, transparent 30%),
+    radial-gradient(circle at 85% 80%, #f8dce8 0, transparent 32%),
+    linear-gradient(135deg, #fff9f6, #fff0f3);
+  font-family: "DM Sans", sans-serif;
+}
+
+.glow {
+  position: fixed;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  filter: blur(2px);
+  opacity: .45;
+  pointer-events: none;
+}
+
+.glow-one {
+  top: -150px;
+  right: -90px;
+  background: #ffc5d4;
+}
+
+.glow-two {
+  bottom: -170px;
+  left: -100px;
+  background: #f6c6d9;
+}
+
+.card {
+  width: min(100%, 590px);
+  min-height: 590px;
+  padding: 38px clamp(24px, 7vw, 58px) 30px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  border: 1px solid rgba(255, 255, 255, .9);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, .78);
+  box-shadow: 0 24px 70px rgba(153, 82, 108, .14), inset 0 1px 0 #fff;
+  backdrop-filter: blur(12px);
+}
+
+.topline {
+  color: #b47a8a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.tiny-heart {
+  color: #e58ba0;
+  padding: 0 7px;
+}
+
+.illustration {
+  height: 155px;
+  width: 190px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  margin: 16px 0 8px;
+}
+
+.heart {
+  color: #e87991;
+  font-size: 88px;
+  line-height: 1;
+  text-shadow: 0 12px 24px rgba(216, 93, 120, .2);
+  animation: heartbeat 2s ease-in-out infinite;
+}
+
+.spark {
+  position: absolute;
+  color: #e6a2b2;
+  font-size: 25px;
+}
+
+.spark-a { top: 24px; left: 24px; }
+.spark-b { top: 16px; right: 26px; font-size: 30px; }
+.spark-c { bottom: 18px; right: 18px; font-size: 19px; }
+
+.eyebrow {
+  margin: 7px 0 13px;
+  color: #bd8796;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+}
+
+h1 {
+  max-width: 470px;
+  min-height: 105px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #704653;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(30px, 6vw, 43px);
+  line-height: 1.2;
+  font-weight: 700;
+  text-wrap: balance;
+  transition: opacity .2s ease, transform .2s ease;
+}
+
+h1.changing {
+  opacity:  0;
+  transform: translateY(8px);
+}
+
+.subtitle {
+  min-height: 24px;
+  margin: 15px 0 27px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.progress-area {
+  width: min(100%, 330px);
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #b18b97;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.progress-track {
+  height: 5px;
+  flex: 1;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #f6e5e9;
+}
+
+.progress-fill {
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #ed9aaf, #d85d78);
+  transition: width .35s ease;
+}
+
+button {
+  min-width: 190px;
+  padding: 15px 24px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  border: 0;
+  border-radius: 999px;
+  color: white;
+  background: linear-gradient(135deg, #e8879e, #ce5875);
+  box-shadow: 0 9px 22px rgba(206, 88, 117, .25);
+  font: 700 14px "DM Sans", sans-serif;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 13px 26px rgba(206, 88, 117, .3);
+}
+
+button:active { transform: translateY(0) scale(.98); }
+button:focus-visible { outline: 3px solid #f3b4c3; outline-offset: 4px; }
+.button-heart { font-size: 16px; }
+
+.hint {
+  margin: 16px 0 0;
+  color: #c1a3ad;
+  font-size: 11px;
+}
+
+.footer {
+  position: fixed;
+  bottom: 15px;
+  color: #b58d99;
+  font-size: 11px;
+  letter-spacing: .5px;
+}
+
+.footer span { color: #df8298; }
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  8% { transform: scale(1.08); }
+  16% { transform: scale(1); }
+  24% { transform: scale(1.05); }
+  32% { transform: scale(1); }
+}
+
+@media (max-width: 480px) {
+  body { padding: 18px 14px 40px; }
+  .card { min-height: 560px; padding-top: 30px; border-radius: 24px; }
+  .illustration { height: 135px; margin-top: 12px; }
+  .heart { font-size: 76px; }
+  h1 { min-height: 125px; }
+  .subtitle { margin-bottom: 22px; }
+}
