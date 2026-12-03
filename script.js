@@ -1,18 +1,15 @@
 const messages = [
-  "bom dia, minha rainha ❤️",
-  "passando para lembrar...",
-  "você é maravilhosa...",
-  "engraçada...",
-  "corajosa...",
-  "tem um cabelo lindo...",
-  "um sorriso incrível...",
-  "e tem um corpo absurdamente perfeito...",
-  "os dias nem sempre serão sem dores, afinal, nem tudo é um mar de rosas...",
-  "mas você",
-  "está sempre maravilhosa",
-  "então nada de deixar essa dor atrapalhar o seu dia",
-  "cabeça para cima e repouso direito, com foco nessa melhora",
-  "um bom dia para você, meu anjo ❤️"
+  "Bom dia, minha obra prima ❤️",
+  "De frente: estonteante",
+  "De costas: maravilhosa",
+  "De lado: linda",
+  "De perto: ainda melhor",
+  "Achou que eu estava falando de você?",
+  "Você está certa, eu estava mesmo",
+  "Lembre-se, você não apenas acorda para vida",
+  "Você governa e conquista",
+  "Que seja mais um dia de recuperação e de coisas boas, meu amor ❤️",
+  "Um bom dia para você, meu anjo ❤️"
 ];
 
 const messageElement = document.getElementById("message");
