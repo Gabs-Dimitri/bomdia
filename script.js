@@ -1,15 +1,16 @@
 const messages = [
-  "Bom dia, minha obra prima ❤️",
-  "De frente: estonteante",
-  "De costas: maravilhosa",
-  "De lado: linda",
-  "De perto: ainda melhor",
-  "Achou que eu estava falando de você?",
-  "Você está certa, eu estava mesmo",
-  "Lembre-se, você não apenas acorda para vida",
-  "Você governa e conquista",
-  "Que seja mais um dia de recuperação e de coisas boas, meu amor ❤️",
-  "Um bom dia para você, meu anjo ❤️"
+  "Bom dia, meu raio de sol ❤️",
+  "Só pra lembrar: você é um pequneo milagre",
+  "Com um coração gigante",
+  "Uma alma linda",
+  "E um sorriso que merece aparecer muito mais",
+  "Então tome seu café",
+  "Ajeite a sua coroa",
+  "Uma dose de amor bem grande",
+  "E lembre-se",
+  "O mundo é um lugar muito melhor porque você existe ❤️",
+  "Que seu dia seja absurdamente lindo!",
+  "Um bom dia para você, meu amor ❤️"
 ];
 
 const messageElement = document.getElementById("message");
