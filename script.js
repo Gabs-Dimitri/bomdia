@@ -1,16 +1,17 @@
 const messages = [
-  "Bom dia, meu raio de sol ❤️",
-  "Só pra lembrar: você é um pequneo milagre",
-  "Com um coração gigante",
-  "Uma alma linda",
-  "E um sorriso que merece aparecer muito mais",
-  "Então tome seu café",
-  "Ajeite a sua coroa",
-  "Uma dose de amor bem grande",
-  "E lembre-se",
-  "O mundo é um lugar muito melhor porque você existe ❤️",
-  "Que seu dia seja absurdamente lindo!",
-  "Um bom dia para você, meu amor ❤️"
+  "Bom dia, minha nuvenzinha de algodão doce ☁️❤️",
+  "Antes desse dia começar",
+  "Preciso que você escute uma coisa",
+  "Você é maravilhosa! 🤩",
+  "Você é brilhante! ✨",
+  "Você é muito mais forte do que pensa ser! 💪🏼",
+  "Doce? Com certeza! 🥝",
+  "Sensível? Também! 🌹",
+  "Você já passou por muita tempestade e não derreteu nem uma vez",
+  "Só ajudou a transformar nessa mulher incrível que hoje é meu amor ❤️",
+  "Que seja mais um dia para sua magia acontecer",
+  "A magia de iluminar o dia das pessoas com esse sorriso radiante ✨",
+  "Um dia maravilhoso para você, meu amor ❤️ 🥰"
 ];
 
 const messageElement = document.getElementById("message");
